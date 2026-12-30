@@ -392,7 +392,7 @@ export const SocketProvider = ({ children }: { children: ReactNode }) => {
     }, 0);
 
     const API_URL =
-      process.env.NEXT_PUBLIC_STRAPI_API_URL?.replace("/api", "") ||
+      process.env.NEXT_PUBLIC_LUPEA_API_URL?.replace(/\/api\/?$/, "") ||
       "http://localhost:1337";
 
     console.log("Connecting to socket:", `${API_URL}/realtime/socket.io`);

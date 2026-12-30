@@ -268,7 +268,7 @@ function NewQuotePageContent() {
       const formData = new FormData();
       formData.append("files", file);
 
-      const API_BASE = process.env.NEXT_PUBLIC_STRAPI_API_URL?.replace("/api", "") || "http://localhost:1337";
+      const API_BASE = process.env.NEXT_PUBLIC_LUPEA_API_URL?.replace(/\/api\/?$/, "") || "http://localhost:1337";
       const res = await fetch(`${API_BASE}/api/upload`, {
         method: "POST",
         headers: {

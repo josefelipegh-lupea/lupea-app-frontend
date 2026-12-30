@@ -55,7 +55,7 @@ function TickIcon({ status }: { status: "sent" | "delivered" | "read" }) {
 function getAttachmentUrl(url: string): string {
   if (url.startsWith("http")) return url;
   const base =
-    process.env.NEXT_PUBLIC_STRAPI_API_URL?.replace("/api", "") ??
+    process.env.NEXT_PUBLIC_LUPEA_API_URL?.replace(/\/api\/?$/, "") ??
     "http://localhost:1337";
   return `${base}${url}`;
 }

@@ -133,7 +133,7 @@ function isValidMessage(message: unknown): message is ChatMessage {
 }
 
 const STRAPI_API_URL =
-  process.env.NEXT_PUBLIC_STRAPI_API_URL ?? "http://localhost:1337/api";
+  process.env.NEXT_PUBLIC_LUPEA_API_URL ?? "http://localhost:1337/api";
 
 // Defensa en profundidad: aunque el home ya oculta el trigger de Lupita para
 // clientes sin el feature flag, este endpoint también lo valida contra el

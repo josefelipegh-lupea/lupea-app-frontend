@@ -1,5 +1,5 @@
 const API_URL =
-  process.env.NEXT_PUBLIC_STRAPI_API_URL ?? "http://localhost:1337/api";
+  process.env.NEXT_PUBLIC_LUPEA_API_URL ?? "http://localhost:1337/api";
 
 export interface StrapiImage {
   id: number;

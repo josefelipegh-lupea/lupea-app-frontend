@@ -158,7 +158,7 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
               return fetchProviderProfileOnce(jwt);
             }
 
-            const endpoint = `${process.env.NEXT_PUBLIC_STRAPI_API_URL}/client-profiles/me`;
+            const endpoint = `${process.env.NEXT_PUBLIC_LUPEA_API_URL}/client-profiles/me`;
             const response = await fetch(endpoint, {
               headers: {
                 Authorization: `Bearer ${jwt}`,
